@@ -1,9 +1,3 @@
-<!-- Isso é um hack para GitHub readme para usar latex: os scripts ficam "invisíveis" devido ao HTML -->
-[comment]: <> (<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>)
-[comment]: <> (<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>)
-
-## Introdução
-
 A previsão do memristor por Leon Chua em 1971 representou um marco na teoria de circuitos elétricos. Baseado em argumentos de simetria matemática, Chua deduziu a existência de um quarto elemento passivo fundamental, complementando resistores, capacitores e indutores. Seu argumento baseia-se na análise das igualdades dos componentes conhecidos até então. São elas:
 
 $$ \frac{dv}{di} = R \qquad \frac{dq}{dv} = C \qquad \frac{d\phi}{di} = L $$ 
