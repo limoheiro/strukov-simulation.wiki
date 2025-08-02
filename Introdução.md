@@ -2,7 +2,7 @@ A previsão do memristor por Leon Chua em 1971 representou um marco na teoria de
 
 $$ \frac{dv}{di} = R \qquad \frac{dq}{dv} = C \qquad \frac{d\phi}{di} = L $$ 
 
-Chua percebeu que as únicas variáveis fundamentais sem relação definida eram o fluxo magnético $\phi$ e a carga q. Assim, Chua postulou em componente que emergiria dessa situação, o \textbf{memristor}. A equação abaixo apresenta essa relação:
+Chua percebeu que as únicas variáveis fundamentais sem relação definida eram o fluxo magnético $\phi$ e a carga q. Assim, Chua postulou em componente que emergiria dessa situação, o _memristor_. A equação abaixo apresenta essa relação:
 
 $$ \frac{d\phi}{dq} = M(q) $$
 
